@@ -1,0 +1,6 @@
+region,total_orders,unique_customers,order_share_pct,total_revenue,avg_order_value
+Southeast,68266,65900,68.65,10232323.5,151.13
+South,14148,13690,14.23,2296975.8,163.58
+Northeast,9394,9140,9.45,1880799.54,201.46
+Central-West,5782,5595,5.81,1023062.0,178.11
+North,1851,1794,1.86,410392.4,223.28

@@ -1,0 +1,94 @@
+table _Measures
+
+	measure 'Total Orders' = DISTINCTCOUNT(fact_orders[order_id])
+		formatString: #,##0
+
+	measure 'Delivered Orders' = CALCULATE([Total Orders], fact_orders[order_status] = "delivered")
+		formatString: #,##0
+
+	measure 'Canceled Orders' = CALCULATE([Total Orders], fact_orders[order_status] = "canceled")
+		formatString: #,##0
+
+	measure 'Valid Orders' = CALCULATE([Total Orders], NOT(fact_orders[order_status] IN {"canceled", "unavailable"}))
+		formatString: #,##0
+
+	measure 'Cancellation Rate %' = DIVIDE([Canceled Orders], [Total Orders], 0)
+		formatString: 0.00%
+
+	measure 'Total Items Sold' = CALCULATE(COUNTROWS(fact_order_items), NOT(fact_orders[order_status] IN {"canceled", "unavailable"}))
+		formatString: #,##0
+
+	measure 'Unique Customers' = DISTINCTCOUNT(dim_customers[customer_unique_id])
+		formatString: #,##0
+
+	measure 'Valid Product Revenue' = CALCULATE(SUM(fact_order_items[price]), NOT(fact_orders[order_status] IN {"canceled", "unavailable"}))
+		formatString: R$ #,##0.00
+
+	measure 'Valid Freight Revenue' = CALCULATE(SUM(fact_order_items[freight_value]), NOT(fact_orders[order_status] IN {"canceled", "unavailable"}))
+		formatString: R$ #,##0.00
+
+	measure 'Total Revenue' = CALCULATE(SUM(fact_order_items[total_item_value]), NOT(fact_orders[order_status] IN {"canceled", "unavailable"}))
+		formatString: R$ #,##0.00
+
+	measure 'Delivered Total Revenue' = CALCULATE(SUM(fact_order_items[total_item_value]), fact_orders[order_status] = "delivered")
+		formatString: R$ #,##0.00
+
+	measure 'Average Order Value' = DIVIDE([Total Revenue], CALCULATE(DISTINCTCOUNT(fact_orders[order_id]), NOT(fact_orders[order_status] IN {"canceled", "unavailable"}), NOT(ISBLANK(fact_orders[order_total_value]))), 0)
+		formatString: R$ #,##0.00
+
+	measure 'Avg Freight Cost per Item' = AVERAGE(fact_order_items[freight_value])
+		formatString: R$ #,##0.00
+
+	measure 'Freight Share of Revenue %' = DIVIDE([Valid Freight Revenue], [Total Revenue], 0)
+		formatString: 0.00%
+
+	measure 'Delivered Orders with Timestamp' = CALCULATE([Total Orders], fact_orders[order_status] = "delivered", NOT(ISBLANK(fact_orders[is_late_delivery])))
+		formatString: #,##0
+
+	measure 'Late Deliveries' = CALCULATE([Total Orders], fact_orders[order_status] = "delivered", fact_orders[is_late_delivery] = 1)
+		formatString: #,##0
+
+	measure 'On-Time Deliveries' = [Delivered Orders with Timestamp] - [Late Deliveries]
+		formatString: #,##0
+
+	measure 'Late Delivery Rate %' = DIVIDE([Late Deliveries], [Delivered Orders with Timestamp], 0)
+		formatString: 0.00%
+
+	measure 'On-Time Delivery Rate %' = DIVIDE([On-Time Deliveries], [Delivered Orders with Timestamp], 0)
+		formatString: 0.00%
+
+	measure 'Avg Delivery Days' = CALCULATE(AVERAGE(fact_orders[delivery_days]), fact_orders[order_status] = "delivered")
+		formatString: 0.00
+
+	measure 'Avg Estimated Delivery Days' = CALCULATE(AVERAGE(fact_orders[estimated_days]), fact_orders[order_status] = "delivered")
+		formatString: 0.00
+
+	measure 'Avg Delay Days (When Late)' = CALCULATE(AVERAGE(fact_orders[delay_days]), fact_orders[order_status] = "delivered", fact_orders[is_late_delivery] = 1)
+		formatString: 0.00
+
+	measure 'Avg Review Score' = AVERAGE(fact_order_reviews[review_score])
+		formatString: 0.00
+
+	measure 'Total Reviews' = COUNTROWS(fact_order_reviews)
+		formatString: #,##0
+
+	measure 'Low Review Share % (1-2 Stars)' = DIVIDE(CALCULATE([Total Reviews], fact_order_reviews[review_score] <= 2), [Total Reviews], 0)
+		formatString: 0.00%
+
+	measure 'High Review Share % (4-5 Stars)' = DIVIDE(CALCULATE([Total Reviews], fact_order_reviews[review_score] >= 4), [Total Reviews], 0)
+		formatString: 0.00%
+
+	measure 'Revenue MoM Growth %' = VAR PrevMonthRev = CALCULATE([Total Revenue], DATEADD(dim_date[date], -1, MONTH)) RETURN DIVIDE([Total Revenue] - PrevMonthRev, PrevMonthRev, BLANK())
+		formatString: 0.00%
+
+	measure 'Orders MoM Growth %' = VAR PrevMonthOrders = CALCULATE([Total Orders], DATEADD(dim_date[date], -1, MONTH)) RETURN DIVIDE([Total Orders] - PrevMonthOrders, PrevMonthOrders, BLANK())
+		formatString: 0.00%
+
+	column Value
+		dataType: int64
+		isHidden
+		sourceColumn: Value
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW("Value", 1)

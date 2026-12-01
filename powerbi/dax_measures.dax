@@ -1,0 +1,169 @@
+// ============================================================================
+// Olist E-Commerce BI Project — DAX Measures Library
+// Reconciles 1:1 with sql/02_kpi_reconciliation.sql and Excel validation
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// 1. CORE VOLUME & ORDER MEASURES
+// ----------------------------------------------------------------------------
+Total Orders = 
+DISTINCTCOUNT(fact_orders[order_id])
+
+Delivered Orders = 
+CALCULATE(
+    [Total Orders],
+    fact_orders[order_status] = "delivered"
+)
+
+Canceled Orders = 
+CALCULATE(
+    [Total Orders],
+    fact_orders[order_status] = "canceled"
+)
+
+Valid Orders = 
+CALCULATE(
+    [Total Orders],
+    NOT(fact_orders[order_status] IN {"canceled", "unavailable"})
+)
+
+Cancellation Rate % = 
+DIVIDE([Canceled Orders], [Total Orders], 0)
+
+Total Items Sold = 
+CALCULATE(
+    COUNTROWS(fact_order_items),
+    NOT(fact_orders[order_status] IN {"canceled", "unavailable"})
+)
+
+Unique Customers = 
+DISTINCTCOUNT(dim_customers[customer_unique_id])
+
+
+// ----------------------------------------------------------------------------
+// 2. REVENUE & FREIGHT MEASURES
+// ----------------------------------------------------------------------------
+Valid Product Revenue = 
+CALCULATE(
+    SUM(fact_order_items[price]),
+    NOT(fact_orders[order_status] IN {"canceled", "unavailable"})
+)
+
+Valid Freight Revenue = 
+CALCULATE(
+    SUM(fact_order_items[freight_value]),
+    NOT(fact_orders[order_status] IN {"canceled", "unavailable"})
+)
+
+Total Revenue = 
+CALCULATE(
+    SUM(fact_order_items[total_item_value]),
+    NOT(fact_orders[order_status] IN {"canceled", "unavailable"})
+)
+
+Delivered Total Revenue = 
+CALCULATE(
+    SUM(fact_order_items[total_item_value]),
+    fact_orders[order_status] = "delivered"
+)
+
+Average Order Value = 
+DIVIDE(
+    [Total Revenue],
+    CALCULATE(
+        DISTINCTCOUNT(fact_orders[order_id]),
+        NOT(fact_orders[order_status] IN {"canceled", "unavailable"}),
+        NOT(ISBLANK(fact_orders[order_total_value]))
+    ),
+    0
+)
+
+Avg Freight Cost per Item = 
+AVERAGE(fact_order_items[freight_value])
+
+Freight Share of Revenue % = 
+DIVIDE([Valid Freight Revenue], [Total Revenue], 0)
+
+
+// ----------------------------------------------------------------------------
+// 3. DELIVERY & LOGISTICS PERFORMANCE MEASURES
+// ----------------------------------------------------------------------------
+Delivered Orders with Timestamp = 
+CALCULATE(
+    [Total Orders],
+    fact_orders[order_status] = "delivered",
+    NOT(ISBLANK(fact_orders[is_late_delivery]))
+)
+
+Late Deliveries = 
+CALCULATE(
+    [Total Orders],
+    fact_orders[order_status] = "delivered",
+    fact_orders[is_late_delivery] = 1
+)
+
+On-Time Deliveries = 
+[Delivered Orders with Timestamp] - [Late Deliveries]
+
+Late Delivery Rate % = 
+DIVIDE([Late Deliveries], [Delivered Orders with Timestamp], 0)
+
+On-Time Delivery Rate % = 
+DIVIDE([On-Time Deliveries], [Delivered Orders with Timestamp], 0)
+
+Avg Delivery Days = 
+CALCULATE(
+    AVERAGE(fact_orders[delivery_days]),
+    fact_orders[order_status] = "delivered"
+)
+
+Avg Estimated Delivery Days = 
+CALCULATE(
+    AVERAGE(fact_orders[estimated_days]),
+    fact_orders[order_status] = "delivered"
+)
+
+Avg Delay Days (When Late) = 
+CALCULATE(
+    AVERAGE(fact_orders[delay_days]),
+    fact_orders[order_status] = "delivered",
+    fact_orders[is_late_delivery] = 1
+)
+
+
+// ----------------------------------------------------------------------------
+// 4. CUSTOMER EXPERIENCE & REVIEW MEASURES
+// ----------------------------------------------------------------------------
+Avg Review Score = 
+AVERAGE(fact_order_reviews[review_score])
+
+Total Reviews = 
+COUNTROWS(fact_order_reviews)
+
+Low Review Share % (1-2 Stars) = 
+DIVIDE(
+    CALCULATE([Total Reviews], fact_order_reviews[review_score] <= 2),
+    [Total Reviews],
+    0
+)
+
+High Review Share % (4-5 Stars) = 
+DIVIDE(
+    CALCULATE([Total Reviews], fact_order_reviews[review_score] >= 4),
+    [Total Reviews],
+    0
+)
+
+
+// ----------------------------------------------------------------------------
+// 5. TIME INTELLIGENCE & GROWTH MEASURES
+// ----------------------------------------------------------------------------
+Revenue MoM Growth % = 
+VAR PrevMonthRev = CALCULATE([Total Revenue], DATEADD(dim_date[date], -1, MONTH))
+RETURN
+DIVIDE([Total Revenue] - PrevMonthRev, PrevMonthRev, BLANK())
+
+Orders MoM Growth % = 
+VAR PrevMonthOrders = CALCULATE([Total Orders], DATEADD(dim_date[date], -1, MONTH))
+RETURN
+DIVIDE([Total Orders] - PrevMonthOrders, PrevMonthOrders, BLANK())

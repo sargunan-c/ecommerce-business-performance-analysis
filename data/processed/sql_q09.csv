@@ -1,0 +1,16 @@
+freight_rank,category,items_sold,avg_item_price,avg_freight_cost,min_freight_cost,max_freight_cost,avg_freight_to_price_pct
+1,computers,203,1098.34,48.45,15.09,193.21,5.66
+2,home_appliances_2,238,476.12,44.54,7.95,170.8,19.93
+3,kitchen_dining_laundry_garden_furniture,281,164.87,42.7,4.49,251.39,35.85
+4,furniture_bedroom,109,183.75,42.5,8.72,147.65,33.37
+5,office_furniture,1691,162.01,40.55,0.0,256.13,27.49
+6,furniture_living_room,503,137.01,35.72,0.56,237.11,32.56
+7,signaling_and_security,199,108.09,32.7,5.75,299.16,54.62
+8,industry_commerce_and_business,268,148.02,29.42,7.95,317.47,28.71
+9,luggage_accessories,1092,128.6,27.88,3.12,170.11,26.08
+10,agro_industry_and_commerce,212,342.12,27.56,7.39,194.55,27.42
+11,musical_instruments,680,281.62,27.41,0.13,294.76,25.31
+12,construction_tools_lights,304,135.13,24.95,7.39,143.76,25.6
+13,small_appliances,679,280.78,23.59,7.01,195.76,25.31
+14,home_construction,604,137.56,22.9,3.33,162.92,26.74
+15,garden_tools,4347,111.63,22.77,0.0,269.0,33.2

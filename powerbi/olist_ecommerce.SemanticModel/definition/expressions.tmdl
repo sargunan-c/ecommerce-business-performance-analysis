@@ -1,0 +1,1 @@
+expression DataFolder = "C:\Users\csarg\.gemini\antigravity\scratch\olist-ecommerce-bi-project\data\processed" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

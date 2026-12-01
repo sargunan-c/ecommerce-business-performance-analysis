@@ -1,0 +1,6 @@
+customer_segment,customer_count,customer_share_pct,total_orders,segment_revenue,revenue_share_pct,avg_customer_ltv
+One-Time Mid-Value (100-299 BRL),38840,40.89,38840,6413862.68,40.76,165.14
+One-Time High-Value (>=300 BRL),9600,10.11,9600,5800529.82,36.86,604.22
+One-Time Low-Value (<100 BRL),43662,45.96,43662,2630876.03,16.72,60.26
+Repeat High-Value,984,1.04,2200,561602.53,3.57,570.73
+Repeat Standard,1904,2.0,3905,328655.97,2.09,172.61

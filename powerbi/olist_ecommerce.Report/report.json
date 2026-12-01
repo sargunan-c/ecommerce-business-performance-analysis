@@ -1,0 +1,220 @@
+{
+  "config": "{\"version\": \"5.53\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU06\", \"version\": \"5.53\", \"type\": 2}}}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "name": "ReportSection1",
+      "displayName": "1. Executive Overview",
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 20,
+          "z": 0,
+          "width": 220,
+          "height": 110,
+          "config": "{\"name\": \"18ee8d57aea3491c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 20, \"z\": 0, \"width\": 220, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\", \"NativeReferenceName\": \"Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Revenue'\"}}}}}]}}}"
+        },
+        {
+          "x": 255,
+          "y": 20,
+          "z": 0,
+          "width": 220,
+          "height": 110,
+          "config": "{\"name\": \"afce6f07d6664c8c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 255, \"y\": 20, \"z\": 0, \"width\": 220, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Orders\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Total Orders\"}, \"Name\": \"_Measures.Total Orders\", \"NativeReferenceName\": \"Total Orders\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Orders'\"}}}}}]}}}"
+        },
+        {
+          "x": 490,
+          "y": 20,
+          "z": 0,
+          "width": 220,
+          "height": 110,
+          "config": "{\"name\": \"4d69d110a204456c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 490, \"y\": 20, \"z\": 0, \"width\": 220, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Average Order Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Average Order Value\"}, \"Name\": \"_Measures.Average Order Value\", \"NativeReferenceName\": \"Average Order Value\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Average Order Value'\"}}}}}]}}}"
+        },
+        {
+          "x": 725,
+          "y": 20,
+          "z": 0,
+          "width": 220,
+          "height": 110,
+          "config": "{\"name\": \"9fad403063fe4cee\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 725, \"y\": 20, \"z\": 0, \"width\": 220, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Cancellation Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Cancellation Rate %\"}, \"Name\": \"_Measures.Cancellation Rate %\", \"NativeReferenceName\": \"Cancellation Rate %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cancellation Rate %'\"}}}}}]}}}"
+        },
+        {
+          "x": 960,
+          "y": 20,
+          "z": 0,
+          "width": 220,
+          "height": 110,
+          "config": "{\"name\": \"21e42c7d0a8f4a4a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 20, \"z\": 0, \"width\": 220, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.On-Time Delivery Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On-Time Delivery Rate %\"}, \"Name\": \"_Measures.On-Time Delivery Rate %\", \"NativeReferenceName\": \"On-Time Delivery Rate %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'On-Time Delivery Rate %'\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 150,
+          "z": 0,
+          "width": 760,
+          "height": 270,
+          "config": "{\"name\": \"0e667fa6348d47fa\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 150, \"z\": 0, \"width\": 760, \"height\": 270, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.year_month\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}], \"Y2\": [{\"queryRef\": \"_Measures.Total Orders\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"year_month\"}, \"Name\": \"dim_date.year_month\", \"NativeReferenceName\": \"year_month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\", \"NativeReferenceName\": \"Total Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Orders\"}, \"Name\": \"_Measures.Total Orders\", \"NativeReferenceName\": \"Total Orders\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"year_month\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly Revenue & Total Orders'\"}}}}}]}}}"
+        },
+        {
+          "x": 800,
+          "y": 150,
+          "z": 0,
+          "width": 440,
+          "height": 270,
+          "config": "{\"name\": \"05f37f86742e46ae\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 800, \"y\": 150, \"z\": 0, \"width\": 440, \"height\": 270, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"barChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_customers.customer_region\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_customers\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"customer_region\"}, \"Name\": \"dim_customers.customer_region\", \"NativeReferenceName\": \"customer_region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\", \"NativeReferenceName\": \"Total Revenue\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue by Customer Region'\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 440,
+          "z": 0,
+          "width": 600,
+          "height": 250,
+          "config": "{\"name\": \"4a1e9cd0324a4a42\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 440, \"z\": 0, \"width\": 600, \"height\": 250, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.order_status\", \"active\": true}, {\"queryRef\": \"_Measures.Total Orders\", \"active\": true}, {\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"fact_orders\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"order_status\"}, \"Name\": \"fact_orders.order_status\", \"NativeReferenceName\": \"order_status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Orders\"}, \"Name\": \"_Measures.Total Orders\", \"NativeReferenceName\": \"Total Orders\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\", \"NativeReferenceName\": \"Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Order Status Breakdown'\"}}}}}]}}}"
+        },
+        {
+          "x": 640,
+          "y": 440,
+          "z": 0,
+          "width": 290,
+          "height": 250,
+          "config": "{\"name\": \"f2280550ab72472d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 440, \"z\": 0, \"width\": 290, \"height\": 250, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.year\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"year\"}, \"Name\": \"dim_date.year\", \"NativeReferenceName\": \"year\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Filter by Year'\"}}}}}]}}}"
+        },
+        {
+          "x": 950,
+          "y": 440,
+          "z": 0,
+          "width": 290,
+          "height": 250,
+          "config": "{\"name\": \"89f5aacfde244656\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 950, \"y\": 440, \"z\": 0, \"width\": 290, \"height\": 250, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customers.customer_region\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_customers\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"customer_region\"}, \"Name\": \"dim_customers.customer_region\", \"NativeReferenceName\": \"customer_region\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Filter by Region'\"}}}}}]}}}"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection2",
+      "displayName": "2. Product & Seller Performance",
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 20,
+          "z": 0,
+          "width": 600,
+          "height": 320,
+          "config": "{\"name\": \"149ba0d84c0a44f9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 20, \"z\": 0, \"width\": 600, \"height\": 320, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"barChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_products.product_category_name_english\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_products\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"product_category_name_english\"}, \"Name\": \"dim_products.product_category_name_english\", \"NativeReferenceName\": \"product_category_name_english\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\", \"NativeReferenceName\": \"Total Revenue\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top Product Categories by Revenue'\"}}}}}]}}}"
+        },
+        {
+          "x": 640,
+          "y": 20,
+          "z": 0,
+          "width": 600,
+          "height": 320,
+          "config": "{\"name\": \"494100e210de4b30\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 20, \"z\": 0, \"width\": 600, \"height\": 320, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_products.product_category_name_english\", \"active\": true}, {\"queryRef\": \"_Measures.Total Orders\", \"active\": true}, {\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}, {\"queryRef\": \"_Measures.Avg Freight Cost per Item\", \"active\": true}, {\"queryRef\": \"_Measures.Cancellation Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_products\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"product_category_name_english\"}, \"Name\": \"dim_products.product_category_name_english\", \"NativeReferenceName\": \"product_category_name_english\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Orders\"}, \"Name\": \"_Measures.Total Orders\", \"NativeReferenceName\": \"Total Orders\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\", \"NativeReferenceName\": \"Total Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Freight Cost per Item\"}, \"Name\": \"_Measures.Avg Freight Cost per Item\", \"NativeReferenceName\": \"Avg Freight Cost per Item\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Cancellation Rate %\"}, \"Name\": \"_Measures.Cancellation Rate %\", \"NativeReferenceName\": \"Cancellation Rate %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category Revenue, Freight & Cancellation Rate'\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 360,
+          "z": 0,
+          "width": 880,
+          "height": 330,
+          "config": "{\"name\": \"50c6494689da4f6c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 360, \"z\": 0, \"width\": 880, \"height\": 330, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_sellers.seller_id\", \"active\": true}, {\"queryRef\": \"dim_sellers.seller_city\", \"active\": true}, {\"queryRef\": \"dim_sellers.seller_state\", \"active\": true}, {\"queryRef\": \"_Measures.Total Orders\", \"active\": true}, {\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}, {\"queryRef\": \"_Measures.Avg Review Score\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_sellers\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"seller_id\"}, \"Name\": \"dim_sellers.seller_id\", \"NativeReferenceName\": \"seller_id\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"seller_city\"}, \"Name\": \"dim_sellers.seller_city\", \"NativeReferenceName\": \"seller_city\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"seller_state\"}, \"Name\": \"dim_sellers.seller_state\", \"NativeReferenceName\": \"seller_state\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Orders\"}, \"Name\": \"_Measures.Total Orders\", \"NativeReferenceName\": \"Total Orders\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\", \"NativeReferenceName\": \"Total Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Review Score\"}, \"Name\": \"_Measures.Avg Review Score\", \"NativeReferenceName\": \"Avg Review Score\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top Sellers by Order Volume & Revenue'\"}}}}}]}}}"
+        },
+        {
+          "x": 920,
+          "y": 360,
+          "z": 0,
+          "width": 320,
+          "height": 160,
+          "config": "{\"name\": \"12cc4f5119b940b6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 920, \"y\": 360, \"z\": 0, \"width\": 320, \"height\": 160, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_products.product_category_name_english\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_products\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"product_category_name_english\"}, \"Name\": \"dim_products.product_category_name_english\", \"NativeReferenceName\": \"product_category_name_english\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Filter by Category'\"}}}}}]}}}"
+        },
+        {
+          "x": 920,
+          "y": 535,
+          "z": 0,
+          "width": 320,
+          "height": 155,
+          "config": "{\"name\": \"623a470894194b49\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 920, \"y\": 535, \"z\": 0, \"width\": 320, \"height\": 155, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_sellers.seller_region\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_sellers\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"seller_region\"}, \"Name\": \"dim_sellers.seller_region\", \"NativeReferenceName\": \"seller_region\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Filter by Seller Region'\"}}}}}]}}}"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection3",
+      "displayName": "3. Delivery & Customer Experience",
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 20,
+          "z": 0,
+          "width": 285,
+          "height": 110,
+          "config": "{\"name\": \"875561c9b53f43b7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 20, \"z\": 0, \"width\": 285, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.On-Time Delivery Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On-Time Delivery Rate %\"}, \"Name\": \"_Measures.On-Time Delivery Rate %\", \"NativeReferenceName\": \"On-Time Delivery Rate %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'On-Time Delivery Rate %'\"}}}}}]}}}"
+        },
+        {
+          "x": 325,
+          "y": 20,
+          "z": 0,
+          "width": 285,
+          "height": 110,
+          "config": "{\"name\": \"72f572f2258c4e91\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 325, \"y\": 20, \"z\": 0, \"width\": 285, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Late Delivery Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Late Delivery Rate %\"}, \"Name\": \"_Measures.Late Delivery Rate %\", \"NativeReferenceName\": \"Late Delivery Rate %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Late Delivery Rate %'\"}}}}}]}}}"
+        },
+        {
+          "x": 630,
+          "y": 20,
+          "z": 0,
+          "width": 285,
+          "height": 110,
+          "config": "{\"name\": \"5b4cb29d859a4790\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 630, \"y\": 20, \"z\": 0, \"width\": 285, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Avg Delivery Days\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Avg Delivery Days\"}, \"Name\": \"_Measures.Avg Delivery Days\", \"NativeReferenceName\": \"Avg Delivery Days\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Delivery Days'\"}}}}}]}}}"
+        },
+        {
+          "x": 935,
+          "y": 20,
+          "z": 0,
+          "width": 285,
+          "height": 110,
+          "config": "{\"name\": \"377de9c60aa547f8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 935, \"y\": 20, \"z\": 0, \"width\": 285, \"height\": 110, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Avg Review Score\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Avg Review Score\"}, \"Name\": \"_Measures.Avg Review Score\", \"NativeReferenceName\": \"Avg Review Score\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Review Score'\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 150,
+          "z": 0,
+          "width": 600,
+          "height": 260,
+          "config": "{\"name\": \"04781d09d5664851\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 150, \"z\": 0, \"width\": 600, \"height\": 260, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_customers.customer_region\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Avg Delivery Days\", \"active\": true}], \"Y2\": [{\"queryRef\": \"_Measures.Late Delivery Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_customers\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"customer_region\"}, \"Name\": \"dim_customers.customer_region\", \"NativeReferenceName\": \"customer_region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Delivery Days\"}, \"Name\": \"_Measures.Avg Delivery Days\", \"NativeReferenceName\": \"Avg Delivery Days\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Late Delivery Rate %\"}, \"Name\": \"_Measures.Late Delivery Rate %\", \"NativeReferenceName\": \"Late Delivery Rate %\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Delivery Days\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Delivery Days & Late Rate by Region'\"}}}}}]}}}"
+        },
+        {
+          "x": 640,
+          "y": 150,
+          "z": 0,
+          "width": 600,
+          "height": 260,
+          "config": "{\"name\": \"0060adaecb3f4eb3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 150, \"z\": 0, \"width\": 600, \"height\": 260, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fact_order_reviews.review_score\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Reviews\", \"active\": true}], \"Y2\": [{\"queryRef\": \"_Measures.Late Delivery Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"fact_order_reviews\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"review_score\"}, \"Name\": \"fact_order_reviews.review_score\", \"NativeReferenceName\": \"review_score\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Reviews\"}, \"Name\": \"_Measures.Total Reviews\", \"NativeReferenceName\": \"Total Reviews\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Late Delivery Rate %\"}, \"Name\": \"_Measures.Late Delivery Rate %\", \"NativeReferenceName\": \"Late Delivery Rate %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"review_score\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Review Score Distribution vs Late Delivery Rate'\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 430,
+          "z": 0,
+          "width": 760,
+          "height": 260,
+          "config": "{\"name\": \"5618825fdf434b52\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 430, \"z\": 0, \"width\": 760, \"height\": 260, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customers.customer_region\", \"active\": true}, {\"queryRef\": \"_Measures.Delivered Orders\", \"active\": true}, {\"queryRef\": \"_Measures.Avg Delivery Days\", \"active\": true}, {\"queryRef\": \"_Measures.Avg Estimated Delivery Days\", \"active\": true}, {\"queryRef\": \"_Measures.Late Delivery Rate %\", \"active\": true}, {\"queryRef\": \"_Measures.Avg Review Score\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"dim_customers\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"customer_region\"}, \"Name\": \"dim_customers.customer_region\", \"NativeReferenceName\": \"customer_region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Delivered Orders\"}, \"Name\": \"_Measures.Delivered Orders\", \"NativeReferenceName\": \"Delivered Orders\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Delivery Days\"}, \"Name\": \"_Measures.Avg Delivery Days\", \"NativeReferenceName\": \"Avg Delivery Days\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Estimated Delivery Days\"}, \"Name\": \"_Measures.Avg Estimated Delivery Days\", \"NativeReferenceName\": \"Avg Estimated Delivery Days\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Late Delivery Rate %\"}, \"Name\": \"_Measures.Late Delivery Rate %\", \"NativeReferenceName\": \"Late Delivery Rate %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Review Score\"}, \"Name\": \"_Measures.Avg Review Score\", \"NativeReferenceName\": \"Avg Review Score\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Regional Delivery & Customer Experience Summary'\"}}}}}]}}}"
+        },
+        {
+          "x": 800,
+          "y": 430,
+          "z": 0,
+          "width": 440,
+          "height": 260,
+          "config": "{\"name\": \"56a960f6dec449de\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 800, \"y\": 430, \"z\": 0, \"width\": 440, \"height\": 260, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fact_order_payments.payment_type\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Orders\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"fact_order_payments\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"payment_type\"}, \"Name\": \"fact_order_payments.payment_type\", \"NativeReferenceName\": \"payment_type\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Orders\"}, \"Name\": \"_Measures.Total Orders\", \"NativeReferenceName\": \"Total Orders\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Orders by Payment Method'\"}}}}}]}}}"
+        }
+      ]
+    }
+  ]
+}

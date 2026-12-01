@@ -1,0 +1,4 @@
+score_bucket,review_count,share_pct,late_delivery_rate_pct,avg_delivery_days,avg_freight_share_pct,avg_items_per_order,avg_order_price
+Low (1-2),12347,12.81,33.7,20.2,21.41,1.32,159.84
+Neutral (3),7961,8.26,10.99,14.26,21.84,1.16,127.48
+High (4-5),76053,78.93,3.5,11.09,20.73,1.11,133.85

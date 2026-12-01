@@ -1,0 +1,32 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw dataset (exceeds GitHub 50MB/100MB limits; download from Kaggle)
+data/raw/*.csv
+data/raw/*.zip
+
+# Generated large processed files & SQLite DB (>100MB; rebuild via scripts/02_prepare_data.py)
+data/processed/*.db
+data/processed/dim_*.csv
+data/processed/fact_*.csv
+
+# Power BI local cache & binary exports
+powerbi/**/.pbi/localSettings.json
+powerbi/**/*.abf
+*.pbix
+
+# Credentials & environment files
+.env
+.env.*
+kaggle.json
+*.key
+*.pem
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+~$*.xlsx

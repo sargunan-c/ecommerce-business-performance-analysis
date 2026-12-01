@@ -1,0 +1,16 @@
+cancel_rank,category,total_orders,canceled_orders,delivered_orders,cancellation_rate_pct
+1,dvds_blu_ray,59,2,56,3.39
+2,fixed_telephony,217,3,212,1.38
+3,books_general_interest,512,7,496,1.37
+4,home_appliances_2,234,3,227,1.28
+5,musical_instruments,628,8,611,1.27
+6,small_appliances,630,8,609,1.27
+7,construction_tools_safety,167,2,159,1.2
+8,costruction_tools_garden,194,2,190,1.03
+9,uncategorized,1451,14,1392,0.96
+10,fashion_male_clothing,112,1,106,0.89
+11,food_drink,227,2,221,0.88
+12,fashion_shoes,240,2,235,0.83
+13,kitchen_dining_laundry_garden_furniture,248,2,241,0.81
+14,toys,3886,31,3804,0.8
+15,air_conditioning,253,2,246,0.79

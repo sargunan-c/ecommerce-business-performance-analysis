@@ -1,0 +1,2 @@
+total_orders,delivered_orders,canceled_orders,valid_orders,cancellation_rate_pct,valid_product_revenue,valid_freight_revenue,valid_total_revenue,delivered_total_revenue,avg_order_value_valid,on_time_delivery_rate_pct,late_delivery_rate_pct,overall_avg_review_score
+99441,96478,625,98207,0.63,13494400.74,2241126.29,15735527.03,15419773.75,160.24,91.89,8.11,4.09
